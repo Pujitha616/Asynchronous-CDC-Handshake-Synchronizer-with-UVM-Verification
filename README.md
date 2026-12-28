@@ -70,3 +70,6 @@ All 200 data transfers were successfully checked with zero mismatches in the sim
 - SystemVerilog
 - Universal Verification Methodology (UVM)
 - Synopsys VCS 2025.06
+
+## UVM TB (EDA Playground):
+https://www.edaplayground.com/x/ckZ2
